@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cloud { fill: #1c2024; }
+      .breathe-dot { fill: #38bdf8; }
+      @media (prefers-color-scheme: dark) {
+        .cloud { fill: #f1f5f9; }
+        .breathe-dot { fill: #38bdf8; }
+      }
+    </style>
+  </defs>
+  <!-- Cloud shape inspired by Breathe Studio motif -->
+  <path class="cloud" d="M10 23h12a6 6 0 0 0 1.2-11.87A8 8 0 0 0 8.5 13.8 5 5 0 0 0 10 23z" />
+  <!-- Breathing accent dot -->
+  <circle class="breathe-dot" cx="24" cy="11" r="3.2" />
+</svg>

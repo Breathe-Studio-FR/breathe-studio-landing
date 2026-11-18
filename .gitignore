@@ -1,0 +1,7 @@
+# Repository and deployment-only metadata
+.git/
+.github/
+*.zip
+.env
+.env.*
+!.env.example

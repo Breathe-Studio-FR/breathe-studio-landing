@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr" data-type="service">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 — Page introuvable | Breathe Studio</title>
+    <meta
+      name="description"
+      content="Cette page n'existe pas ou n'est pas disponible pour le moment. Retournez à Breathe Studio."
+    />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#fdfdfd" id="meta-theme-color" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      (function () {
+        try {
+          const s = localStorage.getItem("breathe-theme");
+          const d = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (s === "dark" || (!s && d)) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <main class="not-found">
+      <div class="not-found__inner">
+        <section class="not-found__copy">
+          <span class="not-found__eyebrow">erreur 404 · adresse introuvable</span>
+          <h1>Cette page <em>n'existe pas.</em></h1>
+          <p class="not-found__lead">
+            L'adresse demandée est incorrecte ou la page a été déplacée.
+            Retournez à l'accueil ou écrivez-nous si le lien devrait
+            fonctionner.
+          </p>
+          <div class="not-found__actions">
+            <a class="btn btn--solid" href="/index.html"
+              >Retourner à l'accueil
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <button type="button" class="not-found__contact">
+              Signaler le lien
+            </button>
+          </div>
+        </section>
+
+        <div
+          class="not-found__art"
+          aria-label="Une personne dont la tête est cachée par des nuages"
+          role="img"
+        >
+          <div class="not-found__figure" aria-hidden="true">
+            <span class="not-found__arm not-found__arm--left"></span>
+            <span class="not-found__arm not-found__arm--right"></span>
+            <span class="not-found__body"></span>
+            <span class="not-found__neck"></span>
+            <span class="not-found__head"></span>
+            <span class="not-found__cloud not-found__cloud--small"></span>
+            <span class="not-found__cloud not-found__cloud--main"></span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
